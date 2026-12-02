@@ -1,0 +1,8 @@
+Item_Presupuesto,Cuenta_Control,Codigo_OmniClass_Tabla_21,Descripcion_Item,Unidad,Cantidad_IFC,Precio_Unitario_USD,Costo_Total_BAC_USD
+PRE-01,CC-01.1,21-01 10 10 10,Concreto reforzado zapatas f'c = 21 MPa (3000 PSI),m3,3.600,380.00,1368.00
+PRE-02,CC-01.2,21-01 10 10 40,Concreto reforzado pedestales f'c = 21 MPa,m3,0.640,450.00,288.00
+PRE-03,CC-01.3,21-01 10 10 30,Concreto reforzado vigas cimentación f'c = 21 MPa,m3,2.208,420.00,927.36
+PRE-04,CC-01.4,21-01 40 10 10,Losa de contrapiso e=0.12m con malla electrosoldada,m2,22.090,48.00,1060.32
+PRE-05,CC-02.1,21-02 10 10 10,Concreto reforzado columnas f'c = 28 MPa (4000 PSI),m3,1.470,520.00,764.40
+PRE-06,CC-02.2,21-02 10 20 10,Concreto reforzado vigas aéreas f'c = 28 MPa,m3,2.232,490.00,1093.68
+PRE-07,CC-02.3,21-02 10 20 30,Placa maciza de cubierta e=0.15m f'c = 28 MPa,m2,28.620,85.00,2432.70

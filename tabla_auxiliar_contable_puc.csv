@@ -1,0 +1,50 @@
+Semana,Comprobante,Tipo_Documento,Tercero_Proveedor,ID_Actividad,Cuenta_Control,Centro_Costo_ERP,Codigo_OmniClass_T21,Cuenta_PUC,Codigo_OmniClass_Recurso,Contrapartida_PUC,Concepto_Contable,Valor_Debito_USD
+1,FE-1001,Factura Electronica,Concretos del Valle S.A.S.,ACT-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,710505,T23: 23-13 13 00,220505,Concreto 21 MPa zapatas Z1-Z4 (incl. desperdicio 7%),522.00
+1,VA-0001,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,711005,T23: 23-13 15 11,140505,Consumo acero figurado zapatas 324 kg,421.20
+1,NM-0001,Nomina + PILA,Cuadrilla Cimentacion,ACT-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,720505,T34: 34-55 21 00,250505,Mano de obra directa semana 1 zapatas,273.60
+1,FE-1004,Factura Electronica,Equipos y Formaletas Ltda.,ACT-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,730505,T35: 35-11 00 00,220505,Alquiler vibrador y formaleta perimetral zapatas,82.08
+1,SC-0001,Acta Subcontrato,Excavaciones Andinas S.A.S.,ACT-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,740505,T22: 22-31 23 00 / 22-07 10 00,233525,Excavacion mecanica y sobreexcavacion terreno blando,121.12
+2,FE-1012,Factura Electronica,Concretos del Valle S.A.S.,ACT-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,710505,T23: 23-13 13 00,220505,Concreto 21 MPa pedestales P1-P4,91.40
+2,VA-0002,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,711005,T23: 23-13 15 11,140505,Consumo acero pedestales 77 kg,100.10
+2,NM-0002,Nomina + PILA,Cuadrilla Cimentacion,ACT-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,720505,T34: 34-55 21 00,250505,Mano de obra directa pedestales (horas extra),75.36
+2,FE-1015,Factura Electronica,Equipos y Formaletas Ltda.,ACT-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,730505,T35: 35-11 00 00,220505,Formaleta especial para pedestales,43.14
+2,FE-1018,Factura Electronica,Concretos del Valle S.A.S.,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,710505,T23: 23-13 13 00,220505,Concreto 21 MPa vigas cimentacion Frente 01,188.00
+2,VA-0003,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,711005,T23: 23-13 15 11,140505,Consumo acero vigas cimentacion VC1-VC2,215.00
+2,NM-0003,Nomina + PILA,Cuadrilla Cimentacion,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,720505,T34: 34-55 21 00,250505,Mano de obra vigas cimentacion Semana 2,115.00
+2,FE-1020,Factura Electronica,Equipos y Formaletas Ltda.,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,730505,T35: 35-11 00 00,220505,Formaleta y vibrado vigas Frente 01,62.00
+3,FE-1029,Factura Electronica,Concretos del Valle S.A.S.,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,710505,T23: 23-13 13 00,220505,Concreto 21 MPa vigas cimentacion Frente 02,132.08
+3,VA-0004,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,711005,T23: 23-13 15 11,140505,Consumo acero vigas cimentacion VC3-VC4,129.50
+3,NM-0004,Nomina + PILA,Cuadrilla Cimentacion,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,720505,T34: 34-55 21 00,250505,Mano de obra cierre vigas cimentacion,71.11
+3,FE-1031,Factura Electronica,Equipos y Formaletas Ltda.,ACT-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,730505,T35: 35-11 00 00,220505,Formaleta lateral vigas Frente 02,37.31
+3,PR-0001,Provision Corte EVM,Concretos del Valle (Por Facturar),ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,710505,T23: 23-13 13 00,233595,Provision concreto fundido contrapiso LC1 sin FE aun,245.00
+3,VA-0005,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,711005,T23: 23-13 15 11,140505,Consumo malla electrosoldada pano LC1 + arranque LC2,110.00
+3,NM-0005,Nomina + PILA,Cuadrilla Pisos,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,720505,T34: 34-55 21 00,250505,Mano de obra nivelacion y fundida contrapiso,165.00
+3,FE-1035,Factura Electronica,Equipos y Formaletas Ltda.,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,730505,T35: 35-11 00 00,220505,Alquiler regla vibratoria y curador Frente 01,65.00
+3,SC-0002,Acta Subcontrato,Compactaciones Colombia S.A.S.,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,740505,T22: 22-31 23 00 / 22-07 10 00,233525,Compactacion sub-base granular Frente 01,95.00
+4,FE-1044,Factura Electronica,Concretos del Valle S.A.S.,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,710505,T23: 23-13 13 00,220505,Concreto 21 MPa contrapiso pano LC2 (cierre),155.00
+4,VA-0006,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,711005,T23: 23-13 15 11,140505,Saldo malla electrosoldada pano LC2,55.00
+4,NM-0006,Nomina + PILA,Cuadrilla Pisos,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,720505,T34: 34-55 21 00,250505,Mano de obra cierre y afinado pano LC2,112.00
+4,FE-1046,Factura Electronica,Equipos y Formaletas Ltda.,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,730505,T35: 35-11 00 00,220505,Equipos corte juntas y curador Frente 02,53.95
+4,SC-0003,Acta Subcontrato,Compactaciones Colombia S.A.S.,ACT-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,740505,T22: 22-31 23 00 / 22-07 10 00,233525,Compactacion sub-base granular Frente 02,64.05
+4,FE-1049,Factura Electronica,Concretos del Valle S.A.S.,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,710505,T23: 23-13 13 00,220505,Concreto 28 MPa columnas C1-C3 y arranque C4,218.00
+4,VA-0007,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,711005,T23: 23-13 15 11,140505,Consumo acero estructural columnas 200 kg,258.00
+4,NM-0007,Nomina + PILA,Cuadrilla Estructura,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,720505,T34: 34-55 21 00,250505,Mano de obra armado y aplome columnas,144.00
+4,FE-1051,Factura Electronica,Equipos y Formaletas Ltda.,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,730505,T35: 35-11 00 00,220505,Alquiler formaleta metalica vertical columnas,90.00
+5,FE-1060,Factura Electronica,Concretos del Valle S.A.S.,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,710505,T23: 23-13 13 00,220505,Concreto 28 MPa remate columna C4,28.00
+5,VA-0008,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,711005,T23: 23-13 15 11,140505,Saldo acero estribos columna C4,28.00
+5,NM-0008,Nomina + PILA,Cuadrilla Estructura,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,720505,T34: 34-55 21 00,250505,Mano de obra remate y desencofrado columnas,14.00
+5,FE-1062,Factura Electronica,Equipos y Formaletas Ltda.,ACT-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,730505,T35: 35-11 00 00,220505,Dias adicionales formaleta columna C4,10.00
+5,FE-1065,Factura Electronica,Concretos del Valle S.A.S.,ACT-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,710505,T23: 23-13 13 00,220505,Concreto 28 MPa vigas aereas VA1-VA4,376.00
+5,VA-0009,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,711005,T23: 23-13 15 11,140505,Consumo acero figurado vigas aereas 290 kg,385.00
+5,NM-0009,Nomina + PILA,Cuadrilla Estructura,ACT-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,720505,T34: 34-55 21 00,250505,Mano de obra armado y fundida vigas aereas,228.00
+5,FE-1068,Factura Electronica,Equipos y Formaletas Ltda.,ACT-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,730505,T35: 35-11 00 00,220505,"Alquiler parales, cerchas y servicio bomba concreto",161.00
+5,PR-0002,Provision Corte EVM,Concretos del Valle (Por Facturar),ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,710505,T23: 23-13 13 00,233595,Provision concreto 28 MPa placa cubierta PC1,310.00
+5,VA-0010,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,711005,T23: 23-13 15 11,140505,Consumo acero parrilla cubierta Frente 01,260.00
+5,NM-0010,Nomina + PILA,Cuadrilla Estructura,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,720505,T34: 34-55 21 00,250505,Mano de obra armado y vaciado cubierta PC1,230.00
+5,FE-1071,Factura Electronica,Equipos y Formaletas Ltda.,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,730505,T35: 35-11 00 00,220505,"Formaleta losa, tacos y bombeo Frente 01",190.00
+5,SC-0004,Acta Subcontrato,Impermeabilizaciones Tec S.A.S.,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,740505,T22: 22-31 23 00 / 22-07 10 00,233525,Preparacion superficie e imprimante cubierta PC1,60.00
+6,FE-1082,Factura Electronica,Concretos del Valle S.A.S.,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,710505,T23: 23-13 13 00,220505,Concreto 28 MPa placa cubierta pano PC2,405.00
+6,VA-0011,Vale Salida Almacen,Almacen Obra (Salida 140505),ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,711005,T23: 23-13 15 11,140505,Consumo acero parrilla cubierta Frente 02,315.00
+6,NM-0011,Nomina + PILA,Cuadrilla Estructura,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,720505,T34: 34-55 21 00,250505,Mano de obra fundida cubierta PC2 y desencofrado,320.00
+6,FE-1085,Factura Electronica,Equipos y Formaletas Ltda.,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,730505,T35: 35-11 00 00,220505,"Formaleta, bomba de concreto y retiro equipos",246.73
+6,SC-0005,Acta Subcontrato,Impermeabilizaciones Tec S.A.S.,ACT-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,740505,T22: 22-31 23 00 / 22-07 10 00,233525,Manto asfaltico e impermeabilizacion total cubierta,183.27

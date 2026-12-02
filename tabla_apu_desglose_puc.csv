@@ -1,0 +1,32 @@
+Item_Presupuesto,Cuenta_Control,Centro_Costo_ERP,Codigo_OmniClass,Cuenta_PUC,Nombre_Cuenta_PUC,Descripcion_Recurso_APU,Porcentaje_Item,Presupuesto_BAC_USD
+PRE-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,710505,Materia Prima - Concretos,Concreto f'c=21 MPa zapatas (3.600 m3),35.53%,486.00
+PRE-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado zapatas (324 kg),30.79%,421.20
+PRE-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,720505,Mano de Obra Directa (Cuadrillas + PILA),Cuadrilla armado y fundida zapatas,20.00%,273.60
+PRE-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,730505,Costos Indirectos - Formaleta y Equipos,"Formaleta perimetral, vibrador y herramienta",6.00%,82.08
+PRE-01,CC-01.1,PRY001-CC01.1,21-01 10 10 10,740505,Contratos de Servicios (Subcontratos),Subcontrato excavacion y solado de limpieza,7.68%,105.12
+PRE-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,710505,Materia Prima - Concretos,Concreto f'c=21 MPa pedestales (0.640 m3),30.00%,86.40
+PRE-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado pedestales (77 kg),34.76%,100.10
+PRE-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,720505,Mano de Obra Directa (Cuadrillas + PILA),Cuadrilla armado y vaciado pedestales,22.00%,63.36
+PRE-02,CC-01.2,PRY001-CC01.2,21-01 10 10 40,730505,Costos Indirectos - Formaleta y Equipos,Formaleta de pedestales y vibrado,13.24%,38.14
+PRE-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,710505,Materia Prima - Concretos,Concreto f'c=21 MPa vigas amarre (2.208 m3),32.14%,298.08
+PRE-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado vigas cimentacion (265 kg),37.15%,344.50
+PRE-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,720505,Mano de Obra Directa (Cuadrillas + PILA),Cuadrilla armado y fundida vigas amarre,20.00%,185.47
+PRE-03,CC-01.3,PRY001-CC01.3,21-01 10 10 30,730505,Costos Indirectos - Formaleta y Equipos,Formaleta lateral y equipo de vibrado,10.71%,99.31
+PRE-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,710505,Materia Prima - Concretos,Concreto f'c=21 MPa contrapiso (2.651 m3),33.75%,357.89
+PRE-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,711005,Materia Prima - Acero y Malla Electrosoldada,Malla electrosoldada 2 panos (110 kg),15.56%,165.00
+PRE-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,720505,Mano de Obra Directa (Cuadrillas + PILA),"Cuadrilla nivelacion, vaciado y afinado",25.00%,265.08
+PRE-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,730505,Costos Indirectos - Formaleta y Equipos,"Regla vibratoria, juntas y curador",10.69%,113.30
+PRE-04,CC-01.4,PRY001-CC01.4,21-01 40 10 10,740505,Contratos de Servicios (Subcontratos),Subcontrato sub-base y compactacion,15.00%,159.05
+PRE-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,710505,Materia Prima - Concretos,Concreto f'c=28 MPa columnas (1.470 m3),29.81%,227.85
+PRE-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado columnas (220 kg),37.41%,286.00
+PRE-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,720505,Mano de Obra Directa (Cuadrillas + PILA),"Cuadrilla armado, aplome y fundida columnas",20.00%,152.88
+PRE-05,CC-02.1,PRY001-CC02.1,21-02 10 10 10,730505,Costos Indirectos - Formaleta y Equipos,Formaleta metalica vertical y andamios,12.78%,97.67
+PRE-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,710505,Materia Prima - Concretos,Concreto f'c=28 MPa vigas aereas (2.232 m3),31.63%,345.96
+PRE-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado vigas aereas (290 kg),34.47%,377.00
+PRE-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,720505,Mano de Obra Directa (Cuadrillas + PILA),Cuadrilla armado y fundida vigas aereas,20.00%,218.74
+PRE-06,CC-02.2,PRY001-CC02.2,21-02 10 20 10,730505,Costos Indirectos - Formaleta y Equipos,"Formaleta, parales, cerchas y bombeo",13.90%,151.98
+PRE-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,710505,Materia Prima - Concretos,Concreto f'c=28 MPa placa cubierta (4.293 m3),27.35%,665.42
+PRE-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,711005,Materia Prima - Acero y Malla Electrosoldada,Acero figurado placa cubierta (430 kg),22.98%,559.00
+PRE-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,720505,Mano de Obra Directa (Cuadrillas + PILA),Cuadrilla armado y fundida 2 panos cubierta,22.00%,535.19
+PRE-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,730505,Costos Indirectos - Formaleta y Equipos,"Formaleta losa, tacos y bomba concreto",17.67%,429.82
+PRE-07,CC-02.3,PRY001-CC02.3,21-02 10 20 30,740505,Contratos de Servicios (Subcontratos),Subcontrato impermeabilizacion y afinado,10.00%,243.27

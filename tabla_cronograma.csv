@@ -1,0 +1,8 @@
+ID_Actividad,Cuenta_Control,Codigo_OmniClass_Tabla_21,Nombre_Actividad,Predecesora,Semana_Inicio,Semana_Fin,Duracion_Semanas,Valor_Planificado_PV_USD
+ACT-01,CC-01.1,21-01 10 10 10,Construcción de Zapatas Aisladas (Z1-Z4),Inicio Obra,1,1,1,1368.00
+ACT-02,CC-01.2,21-01 10 10 40,Construcción de Pedestales (P1-P4),ACT-01,2,2,1,288.00
+ACT-03,CC-01.3,21-01 10 10 30,Vigas de Cimentación / Amarre (VC1-VC4),ACT-02,2,3,2,927.36
+ACT-04,CC-01.4,21-01 40 10 10,Losa de Contrapiso en 2 Paños (LC1-LC2),ACT-03,3,4,2,1060.32
+ACT-05,CC-02.1,21-02 10 10 10,Construcción de Columnas Estructurales (C1-C4),ACT-04,4,4,1,764.40
+ACT-06,CC-02.2,21-02 10 20 10,Vigas Aéreas de Cubierta (VA1-VA4),ACT-05,5,5,1,1093.68
+ACT-07,CC-02.3,21-02 10 20 30,Placa Maciza de Cubierta en 2 Paños (PC1-PC2),ACT-06,5,6,2,2432.70
